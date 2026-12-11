@@ -1,0 +1,19 @@
+provider,model,model_id,input_usd_per_mtok,output_usd_per_mtok,pricing_note,source_url,accessed
+OpenAI,GPT-6.2 Astra,gpt-6.2-astra,8.00,40.00,Standard tier,https://developers.openai.com/api/docs/pricing,2026-12-11
+OpenAI,GPT-6.2 Sol,gpt-6.2-sol,2.00,10.00,Standard tier,https://developers.openai.com/api/docs/pricing,2026-12-11
+OpenAI,GPT-6.1 Terra,gpt-6.1-terra,1.00,5.00,Standard tier; prompts >272K tokens cost 2x input / 1.5x output,https://developers.openai.com/api/docs/models/gpt-6.1-terra,2026-12-11
+OpenAI,GPT-6 Luna,gpt-6-luna,0.10,0.50,Standard tier; prompts >272K tokens cost 2x input / 1.5x output,https://developers.openai.com/api/docs/models/gpt-6-luna,2026-12-11
+Anthropic,Claude Fable 5.2,claude-fable-5-2,8.00,40.00,Base tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-11
+Anthropic,Claude Opus 5.5,claude-opus-5-5,4.00,20.00,Base tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-11
+Anthropic,Claude Sonnet 5.5,claude-sonnet-5-5,2.00,10.00,Base tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-11
+Anthropic,Claude Haiku 5.5,claude-haiku-5-5,0.10,0.50,Prompts up to 100K tokens; above 100K: $0.50 in / $2.50 out,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-11
+Google,Gemini 4 Carbon,gemini-4-carbon,4.00,20.00,Paid tier Standard; output incl. thinking tokens,https://ai.google.dev/gemini-api/docs/pricing,2026-12-11
+Google,Gemini 4 Neon,gemini-4-neon,3.00,15.00,Paid tier Standard; output incl. thinking tokens,https://ai.google.dev/gemini-api/docs/pricing,2026-12-11
+Google,Gemini 4 Hydrogen,gemini-4-hydrogen,1.50,7.50,Paid tier Standard; output incl. thinking tokens,https://ai.google.dev/gemini-api/docs/pricing,2026-12-11
+Google,Gemini 3.8 Flash,gemini-3.8-flash,0.75,3.75,Promotional price through 2026-12-31; rises to $1.50 / $7.50 on 2027-01-01,https://ai.google.dev/gemini-api/docs/pricing,2026-12-11
+Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,0.30,2.50,Paid tier Standard,https://ai.google.dev/gemini-api/docs/pricing,2026-12-11
+xAI,Grok 4.7,grok-4.7,2.00,6.00,Standard; prompts >200K tokens cost 2x,https://docs.x.ai/docs/models,2026-12-11
+DeepSeek,DeepSeek V4 Pro,deepseek-v4-pro,1.32,3.96,Peak price (cache miss); off-peak is 50% lower,https://api-docs.deepseek.com/quick_start/pricing,2026-12-11
+DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,0.30,1.20,Peak price (cache miss); off-peak is 50% lower,https://api-docs.deepseek.com/quick_start/pricing,2026-12-11
+Mistral,Mistral Large 4,mistral-large-4-0,0.70,2.10,Standard; open weights,https://docs.mistral.ai/inference/pricing,2026-12-11
+Mistral,Mistral Small 4,mistral-small-4-0-26-03,0.15,0.60,Standard,https://docs.mistral.ai/inference/pricing,2026-12-11
