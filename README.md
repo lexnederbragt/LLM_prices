@@ -1,4 +1,6 @@
-# LLM API prices – December 2026
+# LLM API prices
+
+Current version: December 2026
 
 Reproducible scatter plot of input vs. output token prices for large language model APIs from six providers (OpenAI, Anthropic, Google, xAI, DeepSeek, Mistral).
 
